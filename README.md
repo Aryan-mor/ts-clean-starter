@@ -21,7 +21,8 @@ AGENTS.md.
 - Install the dependencies with pnpm and run pnpm lint, pnpm check-types and
   pnpm format:check. Show me the real results.
 - Ask me before adding the agent kit (docs/add-agents.md).
-- Add graphify (docs/graphify.md). Ask me before installing its CLI.
+- Add graphify (docs/graphify.md) and gitignore the files it generates. Ask me before
+  installing its CLI.
 - Suggest the ponytail skill (docs/external-skills.md). Install it only if I say yes.
 - Do not commit.
 ```

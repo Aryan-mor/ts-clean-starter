@@ -14,7 +14,18 @@ parsed locally: no model calls, nothing leaves your machine.
    uv tool install graphifyy
    ```
 
-2. Check that `.gitignore` has `graphify-out/` and `.claude/skills/graphify/` (this kit's does).
+2. graphify generates files that must not be committed. Before you run it, add the ones that
+   are missing to the project's `.gitignore`:
+
+   ```gitignore
+   # the graph and its cache, rebuilt on each machine
+   graphify-out/
+   # the /graphify skill the installer copies in
+   .claude/skills/graphify/
+   # backups of files the installer edits
+   *.graphify-bak
+   ```
+
 3. In the project root, build the graph and add the Claude Code hook:
 
    ```sh
@@ -32,7 +43,6 @@ then `graphify update .` after cloning.``
    - Delete `.claude/CLAUDE.md` if the installer created it; otherwise remove only its lines.
    - To keep the `/graphify` skill out of every prompt, add
      `"graphify": "user-invocable-only"` to `skillOverrides` in `.claude/settings.json`.
-   - Delete `.claude/settings.json.graphify-bak` if it made one.
    - Run `pnpm format`.
 5. Commit `.claude/settings.json`.
 

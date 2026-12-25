@@ -32,6 +32,7 @@ pnpm-debug.log*
 # Code graph, rebuilt with `graphify update .` (see docs/graphify.md)
 graphify-out/
 .claude/skills/graphify/
+*.graphify-bak
 
 # Misc
 .DS_Store

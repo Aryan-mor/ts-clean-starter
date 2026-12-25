@@ -67,6 +67,23 @@ Third-party skills are not in git. If a skill listed in `skills-lock.json` is mi
 Ask the user before you run it.
 ```
 
+## Recommended for all coding work
+
+[`DietrichGebert/ponytail`](https://github.com/DietrichGebert/ponytail) (MIT) makes the agent
+write the smallest change that fully solves the task: reuse what exists and add nothing unasked,
+without cutting validation or security.
+
+```sh
+npx skills@latest add DietrichGebert/ponytail -a claude-code -y -s ponytail
+```
+
+This installs the one `ponytail` skill; ignore and track it as above. Leave it visible so Claude
+can load it on coding tasks, or set it to `"user-invocable-only"` to run it only with
+`/ponytail`. Where it differs from `AGENTS.md` (for example on comments), `AGENTS.md` wins.
+
+For its other commands and always-on hooks, install the plugin instead:
+`/plugin marketplace add DietrichGebert/ponytail`, then `/plugin install ponytail@ponytail`.
+
 ## Recommended for web UI work
 
 [`emilkowalski/skills`](https://github.com/emilkowalski/skills) (MIT). Pick what you need:

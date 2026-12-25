@@ -30,8 +30,12 @@ and do not skip the checks. The ready prompt that points here is in [README.md](
    `"name"` field. Do not weaken any rule to make existing code pass. If existing code fails,
    run `pnpm lint:fix` and `pnpm format`, then list what is left (for example `any`).
 6. **Agent kit and external skills (optional, ask first).** Follow
-   [add-agents.md](./add-agents.md) and [external-skills.md](./external-skills.md).
-7. **Verify** with the real commands: `pnpm lint`, `pnpm check-types`, `pnpm format:check`.
+   [add-agents.md](./add-agents.md) and [external-skills.md](./external-skills.md). Suggest
+   the `ponytail` skill from the second file; install it only if the user says yes.
+7. **Code graph.** Add graphify by following [graphify.md](./graphify.md), so the agent finds
+   code with fewer tokens. Ask before you install its CLI on the machine; skip the step if the
+   user says no.
+8. **Verify** with the real commands: `pnpm lint`, `pnpm check-types`, `pnpm format:check`.
    Report each exit code. If something still fails, say so; do not claim it is done.
-8. **Do not commit or push** unless the user asks. Finish with the files added, merged and
+9. **Do not commit or push** unless the user asks. Finish with the files added, merged and
    skipped.

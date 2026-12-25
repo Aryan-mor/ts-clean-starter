@@ -26,8 +26,10 @@ parsed locally: no model calls, nothing leaves your machine.
    graphify on your machine.
 
 4. Tidy what the installer wrote:
-   - Remove the graphify lines it adds to `CLAUDE.md` and `.claude/CLAUDE.md`; `AGENTS.md`
-     already has the rule.
+   - In `CLAUDE.md`, replace the section it adds with one line for teammates (`AGENTS.md`
+     already has the rule): ``Code graph: run `uv tool install graphifyy` once per machine,
+then `graphify update .` after cloning.``
+   - Delete `.claude/CLAUDE.md` if the installer created it; otherwise remove only its lines.
    - To keep the `/graphify` skill out of every prompt, add
      `"graphify": "user-invocable-only"` to `skillOverrides` in `.claude/settings.json`.
    - Delete `.claude/settings.json.graphify-bak` if it made one.
